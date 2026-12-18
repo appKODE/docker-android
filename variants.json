@@ -742,7 +742,9 @@
           "build-tools;37.0.0",
           "platform-tools",
           "platforms;android-36",
-          "platforms;android-37.0"
+          "platforms;android-37.0",
+          "platforms;android-37.1",
+          "platforms;android-37.2"
         ],
         "features": {
           "profiler": false,
@@ -794,6 +796,8 @@
           "platform-tools",
           "platforms;android-36",
           "platforms;android-37.0",
+          "platforms;android-37.1",
+          "platforms;android-37.2",
           "cmake;3.22.1",
           "ndk;26.2.11394342"
         ],
@@ -861,6 +865,8 @@
           "platform-tools",
           "platforms;android-36",
           "platforms;android-37.0",
+          "platforms;android-37.1",
+          "platforms;android-37.2",
           "system-images;android-36;google_apis;x86_64",
           "cmake;3.18.1",
           "cmake;3.22.1",
@@ -932,6 +938,8 @@
           "platform-tools",
           "platforms;android-36",
           "platforms;android-37.0",
+          "platforms;android-37.1",
+          "platforms;android-37.2",
           "system-images;android-37.0;google_apis;x86_64",
           "cmake;3.18.1",
           "cmake;3.22.1",
@@ -1003,6 +1011,8 @@
           "platform-tools",
           "platforms;android-36",
           "platforms;android-37.0",
+          "platforms;android-37.1",
+          "platforms;android-37.2",
           "system-images;android-36;google_apis;x86_64",
           "system-images;android-37.0;google_apis;x86_64",
           "cmake;3.18.1",
@@ -1052,7 +1062,9 @@
           "cmdline-tools;latest",
           "build-tools;37.0.0",
           "platform-tools",
-          "platforms;android-37.0"
+          "platforms;android-37.0",
+          "platforms;android-37.1",
+          "platforms;android-37.2"
         ],
         "features": {
           "profiler": false,
