@@ -20,12 +20,12 @@ All image variants are defined in `variants.json` and released by Git tag.
 | `api35-36-j17-25` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `35,36` | `-` | `-` |
 | `api35-36-j17-25-ndk29-u24-gcc14` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `35,36` | `ndk 29.0.14033849`, `cmake 4.1.1` | `python2`, `gcc14` |
 | `api35-36-j17-21-25-ndk26-emu-api35` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `35,36` (+ `system-image 35`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
-| `api36-37-j17-21-25` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37` | `-` | `-` |
-| `api36-37-j17-21-25-ndk26` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37` | `ndk 26.2.11394342`, `cmake 3.22.1` | `python2` |
-| `api36-37-j17-21-25-ndk26-emu-api36` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37` (+ `system-image 36`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
-| `api36-37-j17-21-25-ndk26-emu-api37` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37` (+ `system-image 37`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
-| `api36-37-j17-21-25-ndk26-emu-api36-37` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37` (+ `system-image 36,37`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
-| `api37-j17-21-25` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `37` | `-` | `-` |
+| `api36-37-j17-21-25` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37,37.1,37.2` | `-` | `-` |
+| `api36-37-j17-21-25-ndk26` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37,37.1,37.2` | `ndk 26.2.11394342`, `cmake 3.22.1` | `python2` |
+| `api36-37-j17-21-25-ndk26-emu-api36` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37,37.1,37.2` (+ `system-image 36`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
+| `api36-37-j17-21-25-ndk26-emu-api37` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37,37.1,37.2` (+ `system-image 37`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
+| `api36-37-j17-21-25-ndk26-emu-api36-37` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `36,37,37.1,37.2` (+ `system-image 36,37`) | `ndk 26.2.11394342`, `cmake 3.18.1/3.22.1` | `python2`, `emulator`, `marathon 0.10.1` |
+| `api37-j17-21-25` | `24.04` | `linux/amd64` | `java-25-amazon-corretto` | `37,37.1,37.2` | `-` | `-` |
 
 Since v5 all variants are on Ubuntu 24.04 (noble, supported) and Java 23 (EOL) is replaced by Java 25.
 Frozen at v4, no longer rebuilt (images stay on Docker Hub): all `*-j17-21-23*`, `*-j17-23*`, `api34-35-j23-*`
